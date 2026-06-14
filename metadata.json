@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 김태희 포트폴리오 아카이브",
+  "description": "한림대학교 디지털인문예술 전공 김태희의 성장 스토리와 프로젝트를 담은 iMessage 스타일의 감성 포트폴리오 아카이브입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
